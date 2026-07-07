@@ -1,0 +1,140 @@
+[{
+  "_id": {
+    "$oid": "69a733e074389d164118e70a"
+  },
+  "name": "Starter AI",
+  "capitalRange": "$1,000 - $10,000",
+  "returnLow": 200,
+  "returnHigh": 350,
+  "returnContext": "Based on historical backtesting and volatility-adjusted strategy modeling.",
+  "cycle": "24 hours",
+  "description": "Designed for new investors seeking structured exposure to innovation-focused equities with automated risk controls.",
+  "features": [
+    {
+      "text": "Automated trade execution",
+      "_id": {
+        "$oid": "69a733e074389d164118e70b"
+      }
+    },
+    {
+      "text": "Risk-adjusted capital deployment",
+      "_id": {
+        "$oid": "69a733e074389d164118e70c"
+      }
+    },
+    {
+      "text": "Portfolio rebalancing",
+      "_id": {
+        "$oid": "69a733e074389d164118e70d"
+      }
+    },
+    {
+      "text": "Monthly performance reporting",
+      "_id": {
+        "$oid": "69a733e074389d164118e70e"
+      }
+    }
+  ],
+  "isActive": true,
+  "highlighted": false,
+  "createdAt": {
+    "$date": "2026-03-03T19:17:52.842Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-03T19:17:52.842Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69a7345374389d164118e716"
+  },
+  "name": "Growth AI",
+  "capitalRange": "$10,000 – $100,000",
+  "returnLow": 350,
+  "returnHigh": 550,
+  "returnContext": "Advanced signal detection with volatility-aware execution framework.",
+  "cycle": "3 days",
+  "description": "Enhanced AI signal modeling focused on high-growth innovation sectors and dynamic capital rotation.",
+  "features": [
+    {
+      "text": "High-frequency signal detection",
+      "_id": {
+        "$oid": "69a7345374389d164118e717"
+      }
+    },
+    {
+      "text": "Sector rotation strategy",
+      "_id": {
+        "$oid": "69a7345374389d164118e718"
+      }
+    },
+    {
+      "text": "Volatility hedging logic",
+      "_id": {
+        "$oid": "69a7345374389d164118e719"
+      }
+    },
+    {
+      "text": "Weekly analytics dashboard",
+      "_id": {
+        "$oid": "69a7345374389d164118e71a"
+      }
+    }
+  ],
+  "isActive": true,
+  "highlighted": false,
+  "createdAt": {
+    "$date": "2026-03-03T19:19:47.594Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-03T19:19:47.594Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69a734b474389d164118e722"
+  },
+  "name": "Elite AI",
+  "capitalRange": "$100,000+",
+  "returnLow": 700,
+  "returnContext": "Multi-layered AI execution across diversified innovation assets.",
+  "cycle": "5 days",
+  "description": "Designed for large capital deployment with structured downside protection and dynamic reallocation systems.",
+  "features": [
+    {
+      "text": "Cross-sector AI allocation engine",
+      "_id": {
+        "$oid": "69a73c1674389d164118e78c"
+      }
+    },
+    {
+      "text": "Downside risk containment protocol",
+      "_id": {
+        "$oid": "69a73c1674389d164118e78d"
+      }
+    },
+    {
+      "text": "Real-time capital rebalancing",
+      "_id": {
+        "$oid": "69a73c1674389d164118e78e"
+      }
+    },
+    {
+      "text": "Dedicated strategy oversight",
+      "_id": {
+        "$oid": "69a73c1674389d164118e78f"
+      }
+    }
+  ],
+  "isActive": true,
+  "highlighted": false,
+  "createdAt": {
+    "$date": "2026-03-03T19:21:24.352Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-03T19:52:54.515Z"
+  },
+  "__v": 0
+}]

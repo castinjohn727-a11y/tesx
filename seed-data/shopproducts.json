@@ -1,0 +1,177 @@
+[{
+  "_id": {
+    "$oid": "69ac7f3a9398d52ee1ae95d1"
+  },
+  "name": "Model Y",
+  "slug": "model-y",
+  "category": "VEHICLE",
+  "description": "",
+  "baseCashPrice": 39990,
+  "heroImage": "https://res.cloudinary.com/do2jdvxzh/image/upload/v1772912441/shop_products/mrmi8lgluhgy3czb1bcd.avif",
+  "gallery": [
+    "https://res.cloudinary.com/do2jdvxzh/image/upload/v1772912441/shop_products/mrmi8lgluhgy3czb1bcd.avif"
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-03-07T19:40:42.925Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-07T19:40:42.925Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ac6c329398d52ee1ae95b9"
+  },
+  "name": "Model S",
+  "slug": "model-s",
+  "category": "VEHICLE",
+  "description": "",
+  "baseCashPrice": 94990,
+  "heroImage": "https://res.cloudinary.com/do2jdvxzh/image/upload/v1772907569/shop_products/aq36923m5clq2s9eb1kn.jpg",
+  "gallery": [
+    "https://res.cloudinary.com/do2jdvxzh/image/upload/v1772907569/shop_products/aq36923m5clq2s9eb1kn.jpg"
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-03-07T18:19:30.206Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-07T19:46:30.408Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ac7e0f9398d52ee1ae95c5"
+  },
+  "name": "Model 3",
+  "slug": "model-3",
+  "category": "VEHICLE",
+  "description": "",
+  "baseCashPrice": 36990,
+  "heroImage": "https://res.cloudinary.com/do2jdvxzh/image/upload/v1772912143/shop_products/vjembb6zp8ymaabtyvtf.avif",
+  "gallery": [
+    "https://res.cloudinary.com/do2jdvxzh/image/upload/v1772912143/shop_products/vjembb6zp8ymaabtyvtf.avif"
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-03-07T19:35:43.715Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-07T19:35:43.715Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ac7fd99398d52ee1ae95dd"
+  },
+  "name": "Model X",
+  "slug": "model-x",
+  "category": "VEHICLE",
+  "description": "",
+  "baseCashPrice": 99990,
+  "heroImage": "https://res.cloudinary.com/do2jdvxzh/image/upload/v1772912600/shop_products/artqw7clgs2xkivyktel.avif",
+  "gallery": [
+    "https://res.cloudinary.com/do2jdvxzh/image/upload/v1772912600/shop_products/artqw7clgs2xkivyktel.avif"
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-03-07T19:43:21.046Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-07T19:43:21.046Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ac80869398d52ee1ae95e6"
+  },
+  "name": "Cybertruck",
+  "slug": "cybertruck",
+  "category": "VEHICLE",
+  "description": "",
+  "baseCashPrice": 69990,
+  "heroImage": "https://res.cloudinary.com/do2jdvxzh/image/upload/v1772912774/shop_products/fg6egsdynvtmhmnoftfo.avif",
+  "gallery": [
+    "https://res.cloudinary.com/do2jdvxzh/image/upload/v1772912774/shop_products/fg6egsdynvtmhmnoftfo.avif"
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-03-07T19:46:14.402Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-07T19:46:14.402Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a19e0b1e7ec9bf782372621"
+  },
+  "name": "Solar Panels",
+  "slug": "solar-panels",
+  "category": "ENERGY",
+  "description": "Power Your Home and Reduce Your Electricity Bill",
+  "baseCashPrice": 8000,
+  "heroImage": "https://res.cloudinary.com/do2jdvxzh/image/upload/v1780080814/shop_products/ds1lmks48ikucwmtelwp.avif",
+  "gallery": [
+    "https://res.cloudinary.com/do2jdvxzh/image/upload/v1780080814/shop_products/ds1lmks48ikucwmtelwp.avif",
+    "https://res.cloudinary.com/do2jdvxzh/image/upload/v1780080815/shop_products/o8w9yib2tfjp1jris51m.avif"
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-05-29T18:53:37.525Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T18:54:17.066Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a19e167e7ec9bf78237263c"
+  },
+  "name": "Powerwall 3",
+  "slug": "powerwall-3",
+  "category": "ENERGY",
+  "description": "Store energy and solar power for intelligent home battery backup.",
+  "baseCashPrice": 5600,
+  "heroImage": "https://res.cloudinary.com/do2jdvxzh/image/upload/v1780080998/shop_products/gjlkvdmdzuepurykgxrf.avif",
+  "gallery": [
+    "https://res.cloudinary.com/do2jdvxzh/image/upload/v1780080998/shop_products/gjlkvdmdzuepurykgxrf.avif"
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-05-29T18:56:39.924Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T18:56:39.924Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a19e21de7ec9bf782372646"
+  },
+  "name": "Solar Roof",
+  "slug": "solar-roof",
+  "category": "ENERGY",
+  "description": "Generate Clean Energy With Your Roof.",
+  "baseCashPrice": 8000,
+  "heroImage": "https://res.cloudinary.com/do2jdvxzh/image/upload/v1780081180/shop_products/c8u5txfvwxxgz79zdlgg.avif",
+  "gallery": [
+    "https://res.cloudinary.com/do2jdvxzh/image/upload/v1780081180/shop_products/c8u5txfvwxxgz79zdlgg.avif"
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-05-29T18:59:41.444Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T18:59:41.444Z"
+  },
+  "__v": 0
+}]

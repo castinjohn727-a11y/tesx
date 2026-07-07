@@ -1,0 +1,995 @@
+[{
+  "_id": {
+    "$oid": "69dbd534b14d99643e057eda"
+  },
+  "name": "Space City Infrastructure Fund",
+  "company": "SpaceX",
+  "slug": "spacex-space-city",
+  "tagline": "Own a stake in humanity's first interplanetary city. Boca Chica is being transformed — be part of the foundation.",
+  "heroImage": "/images/hero1.jpg",
+  "heroBgColor": "#0047AB",
+  "description": "Space City (Starbase, Texas) is SpaceX's ground-up development of the world's first purpose-built astronautical city. Beyond the launch infrastructure, SpaceX is constructing residential districts, power grids, desalination plants, and commercial zones — all optimised for a future where Earth and Mars are connected by Starship.\n\nThe Space City Infrastructure Fund gives qualified investors direct financial exposure to this development. Capital is allocated across land development, utility infrastructure, and logistics corridors serving both the launch facility and the growing civilian township.\n\nThis is not a satellite venture or a space tourism ticket. This is ground-level infrastructure in a location that will be one of the most consequential pieces of real estate on Earth — and the departure point for the first human city on Mars.",
+  "highlights": [
+    "Direct exposure to Starbase (Boca Chica) infrastructure development — utilities, roads, and residential buildout",
+    "Backed by the only privately-funded company that has successfully landed and re-flown orbital-class boosters",
+    "Starship's launch cadence is scaling: infrastructure demand is growing proportionally to flight frequency",
+    "Diversified allocation across utilities, logistics, and residential — not a single-point-of-failure bet",
+    "Early-tier investors locked in at pre-approval valuations before commercial development phases commence"
+  ],
+  "status": "open",
+  "isActive": true,
+  "isFeatured": true,
+  "totalRaiseTarget": 500000000,
+  "currentRaised": 127400000,
+  "investorCount": 3847,
+  "launchDate": {
+    "$date": "2025-10-01T00:00:00.000Z"
+  },
+  "closeDate": {
+    "$date": "2026-09-30T00:00:00.000Z"
+  },
+  "expectedYieldLow": 18,
+  "expectedYieldHigh": 75,
+  "yieldType": "on_exit",
+  "tranches": [
+    {
+      "name": "Explorer",
+      "badge": "Entry",
+      "minimumAmount": 1000,
+      "maximumAmount": 24999,
+      "yieldLow": 18,
+      "yieldHigh": 30,
+      "spotsTotal": 5000,
+      "spotsFilled": 2143,
+      "isCustomTerms": false
+    },
+    {
+      "name": "Pioneer",
+      "badge": "Most Popular",
+      "minimumAmount": 25000,
+      "maximumAmount": 249999,
+      "yieldLow": 35,
+      "yieldHigh": 60,
+      "spotsTotal": 1000,
+      "spotsFilled": 412,
+      "isCustomTerms": false
+    },
+    {
+      "name": "Visionary",
+      "badge": "Exclusive",
+      "minimumAmount": 250000,
+      "maximumAmount": null,
+      "yieldLow": 60,
+      "yieldHigh": 75,
+      "spotsTotal": 100,
+      "spotsFilled": 22,
+      "isCustomTerms": false
+    }
+  ],
+  "milestones": [
+    {
+      "title": "Site Acquisition & Environmental Clearance",
+      "description": "Secured land parcels for Phase 1 residential and utility corridors.",
+      "targetDate": {
+        "$date": "2025-03-01T00:00:00.000Z"
+      },
+      "completed": true,
+      "completedAt": {
+        "$date": "2025-02-18T00:00:00.000Z"
+      }
+    },
+    {
+      "title": "Fund Close — Series A",
+      "description": "Reach $150M initial fundraise target to commence Phase 1 construction.",
+      "targetDate": {
+        "$date": "2026-03-31T00:00:00.000Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "Phase 1 Construction Start",
+      "description": "Groundbreaking on utility grid and first 200-unit residential block.",
+      "targetDate": {
+        "$date": "2026-06-01T00:00:00.000Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "First Occupancy",
+      "description": "SpaceX staff housing and commercial units open for lease.",
+      "targetDate": {
+        "$date": "2027-01-01T00:00:00.000Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "Phase 2 Commercial District",
+      "description": "Retail, hospitality, and logistics hubs serving the expanded Starbase community.",
+      "targetDate": {
+        "$date": "2027-12-01T00:00:00.000Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "Exit / Liquidity Event",
+      "description": "Structured exit via secondary market or fund wind-down with distribution to investors.",
+      "targetDate": {
+        "$date": "2029-06-01T00:00:00.000Z"
+      },
+      "completed": false
+    }
+  ],
+  "documents": [
+    {
+      "label": "Investment Prospectus",
+      "url": "#"
+    },
+    {
+      "label": "Phase 1 Architecture Overview",
+      "url": "#"
+    },
+    {
+      "label": "Risk Disclosure Statement",
+      "url": "#"
+    }
+  ],
+  "riskLevel": "high",
+  "createdAt": {
+    "$date": "2026-04-12T17:24:04.853Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-13T03:12:26.186Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69dbd535b14d99643e057ede"
+  },
+  "name": "Underground Tunnel Network",
+  "company": "BoringCompany",
+  "slug": "boring-company-tunnel-network",
+  "tagline": "The infrastructure layer beneath tomorrow's cities. Zero traffic. Zero emissions. Full-speed point-to-point transit.",
+  "heroImage": "/images/hero2.jpg",
+  "heroBgColor": "#E05A00",
+  "description": "The Boring Company's Loop system is already operational in Las Vegas — transporting over 3 million passengers annually through its underground tunnels at speeds that make surface traffic obsolete. The next phase is an order of magnitude larger.\n\nThe Underground Tunnel Network Fund finances the excavation, fit-out, and operational infrastructure for three new city contracts in active negotiation across the US and internationally. Each tunnel system generates recurring revenue from city transit authorities, private operators, and commercial logistics users — creating a diversified cash-flow base with long-duration contracts.\n\nThis is not speculative technology. Boring machines are in the ground. Revenue is already flowing. This fund is expanding a proven system — not building a prototype.",
+  "highlights": [
+    "Las Vegas Loop: 68 stations, 30+ miles planned, already operational and revenue-generating",
+    "Tunnelling cost curves dropping below $10M per mile — 10× cheaper than traditional subway construction",
+    "Active contracts with multiple US cities and international municipalities in due-diligence phase",
+    "Recurring revenue model: city transit authorities pay per-mile and per-passenger levies",
+    "Carbon-free transit: all vehicles within the Loop ecosystem are electric-only"
+  ],
+  "status": "open",
+  "isActive": true,
+  "isFeatured": true,
+  "totalRaiseTarget": 250000000,
+  "currentRaised": 89702000,
+  "investorCount": 5215,
+  "launchDate": {
+    "$date": "2025-11-01T00:00:00.000Z"
+  },
+  "closeDate": {
+    "$date": "2026-08-31T00:00:00.000Z"
+  },
+  "expectedYieldLow": 15,
+  "expectedYieldHigh": 55,
+  "yieldType": "annual_percent",
+  "yieldCycle": null,
+  "tranches": [
+    {
+      "name": "Explorer",
+      "badge": "Entry",
+      "minimumAmount": 1000,
+      "maximumAmount": 19999,
+      "yieldLow": 15,
+      "yieldHigh": 25,
+      "spotsTotal": 8000,
+      "spotsFilled": 4103,
+      "isCustomTerms": false
+    },
+    {
+      "name": "Pioneer",
+      "badge": "Best Value",
+      "minimumAmount": 20000,
+      "maximumAmount": 199999,
+      "yieldLow": 28,
+      "yieldHigh": 45,
+      "spotsTotal": 1500,
+      "spotsFilled": 631,
+      "isCustomTerms": false
+    },
+    {
+      "name": "Visionary",
+      "badge": "Institutional",
+      "minimumAmount": 200000,
+      "maximumAmount": null,
+      "yieldLow": 45,
+      "yieldHigh": 55,
+      "spotsTotal": 75,
+      "spotsFilled": 18,
+      "isCustomTerms": false
+    }
+  ],
+  "milestones": [
+    {
+      "title": "Las Vegas Loop — Phase 1 Complete",
+      "description": "14 stations operational; 3M+ passengers transported.",
+      "targetDate": {
+        "$date": "2024-06-01T00:00:00.000Z"
+      },
+      "completed": true,
+      "completedAt": {
+        "$date": "2024-05-22T00:00:00.000Z"
+      }
+    },
+    {
+      "title": "Series B Fund Close",
+      "description": "Reach $100M to commence new-city contract negotiations.",
+      "targetDate": {
+        "$date": "2026-04-30T00:00:00.000Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "City Contract Signings",
+      "description": "Execute LOIs with a minimum of 2 new city authorities.",
+      "targetDate": {
+        "$date": "2026-07-01T00:00:00.000Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "Excavation Start — City 2",
+      "description": "Boring machines mobilised for first non-Las Vegas deployment.",
+      "targetDate": {
+        "$date": "2026-12-01T00:00:00.000Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "Revenue Commencement — City 2",
+      "description": "First paid transit journeys on new network corridor.",
+      "targetDate": {
+        "$date": "2028-03-01T00:00:00.000Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "Annual Yield Distribution",
+      "description": "First annual yield distribution to fund investors.",
+      "targetDate": {
+        "$date": "2027-01-01T00:00:00.000Z"
+      },
+      "completed": false
+    }
+  ],
+  "documents": [
+    {
+      "label": "Fund Overview Prospectus",
+      "url": "#"
+    },
+    {
+      "label": "Las Vegas Loop Operations Report",
+      "url": "#"
+    },
+    {
+      "label": "Risk & Regulatory Disclosure",
+      "url": "#"
+    }
+  ],
+  "riskLevel": "high",
+  "createdAt": {
+    "$date": "2026-04-12T17:24:05.224Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-13T03:35:31.427Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69df5a74d307f8be7ce8d5a2"
+  },
+  "name": "Starship Commercial Fleet Expansion",
+  "company": "SpaceX",
+  "slug": "spacex-starship-commercial-fleet",
+  "tagline": "Own a stake in the world's most powerful rocket programme",
+  "heroImage": "https://res.cloudinary.com/do2jdvxzh/image/upload/v1776248177/projects/spacex-starship.jpg",
+  "heroBgColor": "#0047AB",
+  "description": "SpaceX is expanding its Starship orbital fleet to meet surging commercial launch demand. This raise funds production of three additional Starship vehicles and upgrades to the Boca Chica launch infrastructure, targeting a cadence of 48 commercial launches per year by 2027.",
+  "highlights": [
+    "Projected 48 commercial launches/yr by 2027",
+    "Secured $2.1B in anchor launch contracts",
+    "First reusable super-heavy-lift vehicle in history",
+    "NASA Artemis lunar surface mission partner",
+    "Production cost per launch trending below $10M"
+  ],
+  "status": "open",
+  "isActive": true,
+  "isFeatured": true,
+  "totalRaiseTarget": 150000000,
+  "currentRaised": 47200000,
+  "investorCount": 318,
+  "launchDate": {
+    "$date": "2026-02-15T09:29:21.139Z"
+  },
+  "closeDate": {
+    "$date": "2026-08-15T09:29:21.139Z"
+  },
+  "expectedYieldLow": 22,
+  "expectedYieldHigh": 65,
+  "yieldType": "on_exit",
+  "tranches": [
+    {
+      "name": "Explorer",
+      "badge": "Entry",
+      "minimumAmount": 5000,
+      "maximumAmount": 49999,
+      "yieldLow": 22,
+      "yieldHigh": 30,
+      "spotsTotal": 500,
+      "spotsFilled": 214,
+      "isCustomTerms": false
+    },
+    {
+      "name": "Pioneer",
+      "badge": "Popular",
+      "minimumAmount": 50000,
+      "maximumAmount": 249999,
+      "yieldLow": 35,
+      "yieldHigh": 50,
+      "spotsTotal": 150,
+      "spotsFilled": 72,
+      "isCustomTerms": false
+    },
+    {
+      "name": "Visionary",
+      "badge": "Exclusive",
+      "minimumAmount": 250000,
+      "maximumAmount": null,
+      "yieldLow": 55,
+      "yieldHigh": 65,
+      "spotsTotal": 30,
+      "spotsFilled": 8,
+      "isCustomTerms": false
+    }
+  ],
+  "milestones": [
+    {
+      "title": "Regulatory approvals secured",
+      "description": "FAA launch licence amended for commercial cadence",
+      "targetDate": {
+        "$date": "2026-01-15T09:29:21.139Z"
+      },
+      "completed": true,
+      "completedAt": {
+        "$date": "2026-01-15T09:29:21.139Z"
+      }
+    },
+    {
+      "title": "Vehicle 4 roll-out to pad",
+      "targetDate": {
+        "$date": "2026-05-15T09:29:21.139Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "First commercial payload launch",
+      "targetDate": {
+        "$date": "2026-07-15T09:29:21.139Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "Full 48-launch cadence achieved",
+      "targetDate": {
+        "$date": "2027-10-15T09:29:21.139Z"
+      },
+      "completed": false
+    }
+  ],
+  "documents": [],
+  "riskLevel": "high",
+  "createdAt": {
+    "$date": "2026-04-15T09:29:24.118Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-15T10:16:16.932Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69df5a74d307f8be7ce8d5a7"
+  },
+  "name": "Gigafactory Mexico — Phase 1",
+  "company": "Tesla",
+  "slug": "tesla-gigafactory-mexico-phase-1",
+  "tagline": "Fund the next generation of affordable Tesla vehicles",
+  "heroImage": "https://res.cloudinary.com/do2jdvxzh/image/upload/v1776248179/projects/tesla-gigafactory-mexico.jpg",
+  "heroBgColor": "#CC0000",
+  "description": "Tesla's Gigafactory Mexico in Nuevo León will produce the next-generation affordable vehicle platform targeting a $25,000 price point. Phase 1 covers civil works, press shop commissioning, and body-in-white line installation with an initial production capacity of 250,000 units per year.",
+  "highlights": [
+    "Targeting 250,000 units/yr in Phase 1",
+    "Next-gen $25K vehicle — largest addressable market in EV history",
+    "State tax incentives totalling $800M over 10 years",
+    "Proximity to US border reduces logistics cost by 18%",
+    "Battery supply secured via 4680 cell offtake agreement"
+  ],
+  "status": "open",
+  "isActive": true,
+  "isFeatured": true,
+  "totalRaiseTarget": 200000000,
+  "currentRaised": 91500000,
+  "investorCount": 541,
+  "launchDate": {
+    "$date": "2026-01-15T09:29:21.139Z"
+  },
+  "closeDate": {
+    "$date": "2026-09-15T09:29:21.139Z"
+  },
+  "expectedYieldLow": 18,
+  "expectedYieldHigh": 45,
+  "yieldType": "on_exit",
+  "tranches": [
+    {
+      "name": "Explorer",
+      "badge": "Entry",
+      "minimumAmount": 2500,
+      "maximumAmount": 24999,
+      "yieldLow": 18,
+      "yieldHigh": 25,
+      "spotsTotal": 800,
+      "spotsFilled": 412,
+      "isCustomTerms": false
+    },
+    {
+      "name": "Pioneer",
+      "badge": "Popular",
+      "minimumAmount": 25000,
+      "maximumAmount": 99999,
+      "yieldLow": 28,
+      "yieldHigh": 38,
+      "spotsTotal": 200,
+      "spotsFilled": 95,
+      "isCustomTerms": false
+    },
+    {
+      "name": "Visionary",
+      "badge": "Exclusive",
+      "minimumAmount": 100000,
+      "maximumAmount": null,
+      "yieldLow": 38,
+      "yieldHigh": 45,
+      "spotsTotal": 50,
+      "spotsFilled": 17,
+      "isCustomTerms": false
+    }
+  ],
+  "milestones": [
+    {
+      "title": "Land acquisition complete",
+      "targetDate": {
+        "$date": "2025-10-15T09:29:21.139Z"
+      },
+      "completed": true,
+      "completedAt": {
+        "$date": "2025-10-15T09:29:21.139Z"
+      }
+    },
+    {
+      "title": "Permitting & environmental approval",
+      "targetDate": {
+        "$date": "2026-03-15T09:29:21.139Z"
+      },
+      "completed": true,
+      "completedAt": {
+        "$date": "2026-03-15T09:29:21.139Z"
+      }
+    },
+    {
+      "title": "Civil works & foundation pour",
+      "targetDate": {
+        "$date": "2026-07-15T09:29:21.139Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "Press shop commissioning",
+      "targetDate": {
+        "$date": "2027-01-15T09:29:21.139Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "First vehicle off the line",
+      "targetDate": {
+        "$date": "2027-10-15T09:29:21.139Z"
+      },
+      "completed": false
+    }
+  ],
+  "documents": [],
+  "riskLevel": "medium",
+  "createdAt": {
+    "$date": "2026-04-15T09:29:24.298Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-15T10:16:18.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69df5a74d307f8be7ce8d5ab"
+  },
+  "name": "xAI Colossus II — 1M GPU Cluster",
+  "company": "xAI",
+  "slug": "xai-colossus-ii-gpu-cluster",
+  "tagline": "Back the infrastructure powering the world's most powerful AI",
+  "heroImage": "https://res.cloudinary.com/do2jdvxzh/image/upload/v1776248181/projects/xai-colossus.jpg",
+  "heroBgColor": "#1a1a2e",
+  "description": "xAI is constructing Colossus II, a 1,000,000 GPU AI training supercomputer in Memphis, Tennessee — ten times the scale of the original Colossus. The cluster will train future generations of the Grok model family and provide API compute to enterprise customers, generating recurring revenue from day one of partial operation.",
+  "highlights": [
+    "1,000,000 H100/H200 equivalent GPU target",
+    "Enterprise API revenue begins at 20% cluster build-out",
+    "Grok API already generating $400M+ annualised revenue",
+    "Co-location deal with Memphis Light, Gas & Water — lowest cost power",
+    "Strategic moat: one of only 3 frontier AI training clusters globally"
+  ],
+  "status": "open",
+  "isActive": true,
+  "isFeatured": true,
+  "totalRaiseTarget": 300000000,
+  "currentRaised": 128000000,
+  "investorCount": 289,
+  "launchDate": {
+    "$date": "2026-03-15T09:29:21.139Z"
+  },
+  "closeDate": {
+    "$date": "2026-10-15T09:29:21.139Z"
+  },
+  "expectedYieldLow": 28,
+  "expectedYieldHigh": 90,
+  "yieldType": "on_exit",
+  "tranches": [
+    {
+      "name": "Explorer",
+      "badge": "Entry",
+      "minimumAmount": 10000,
+      "maximumAmount": 99999,
+      "yieldLow": 28,
+      "yieldHigh": 40,
+      "spotsTotal": 400,
+      "spotsFilled": 167,
+      "isCustomTerms": false
+    },
+    {
+      "name": "Pioneer",
+      "badge": "Popular",
+      "minimumAmount": 100000,
+      "maximumAmount": 499999,
+      "yieldLow": 45,
+      "yieldHigh": 65,
+      "spotsTotal": 80,
+      "spotsFilled": 31,
+      "isCustomTerms": false
+    },
+    {
+      "name": "Visionary",
+      "badge": "Exclusive",
+      "minimumAmount": 500000,
+      "maximumAmount": null,
+      "yieldLow": 70,
+      "yieldHigh": 90,
+      "spotsTotal": 20,
+      "spotsFilled": 5,
+      "isCustomTerms": false
+    }
+  ],
+  "milestones": [
+    {
+      "title": "Memphis site secured & power agreement signed",
+      "targetDate": {
+        "$date": "2026-02-15T09:29:21.139Z"
+      },
+      "completed": true,
+      "completedAt": {
+        "$date": "2026-02-15T09:29:21.139Z"
+      }
+    },
+    {
+      "title": "Phase 1 — 100K GPU online",
+      "targetDate": {
+        "$date": "2026-06-15T09:29:21.139Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "Enterprise API commercial launch",
+      "targetDate": {
+        "$date": "2026-08-15T09:29:21.139Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "Phase 2 — 500K GPU online",
+      "targetDate": {
+        "$date": "2027-02-15T09:29:21.139Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "Full 1M GPU cluster operational",
+      "targetDate": {
+        "$date": "2027-10-15T09:29:21.139Z"
+      },
+      "completed": false
+    }
+  ],
+  "documents": [],
+  "riskLevel": "high",
+  "createdAt": {
+    "$date": "2026-04-15T09:29:24.474Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-15T10:16:20.756Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69df5a74d307f8be7ce8d5b0"
+  },
+  "name": "Neuralink N2 — Expanded Clinical Programme",
+  "company": "Neuralink",
+  "slug": "neuralink-n2-clinical-programme",
+  "tagline": "Invest in the future of human-computer symbiosis",
+  "heroImage": "https://res.cloudinary.com/do2jdvxzh/image/upload/v1776248290/projects/neuralink-n2.jpg",
+  "heroBgColor": "#4B0082",
+  "description": "Neuralink's N2 device programme expands the PRIME study to 50 paralysis patients across 12 sites globally, while advancing the R&D roadmap toward a second-generation implant with 10× electrode density and wireless charging. This raise supports clinical operations, device manufacturing scale-up, and regulatory pathway for FDA Breakthrough Device approval.",
+  "highlights": [
+    "First BCI to achieve sustained telepathic cursor control in humans",
+    "FDA Breakthrough Device designation secured",
+    "N2 device targets 10× electrode density vs N1",
+    "50-patient PRIME expansion across 12 global sites",
+    "Licensing pipeline value estimated at $8B by independent analysts"
+  ],
+  "status": "open",
+  "isActive": true,
+  "isFeatured": false,
+  "totalRaiseTarget": 80000000,
+  "currentRaised": 19400000,
+  "investorCount": 143,
+  "launchDate": {
+    "$date": "2026-03-15T09:29:21.139Z"
+  },
+  "closeDate": {
+    "$date": "2026-11-15T09:29:21.139Z"
+  },
+  "expectedYieldLow": 30,
+  "expectedYieldHigh": null,
+  "yieldType": "on_exit",
+  "tranches": [
+    {
+      "name": "Explorer",
+      "badge": "Entry",
+      "minimumAmount": 10000,
+      "maximumAmount": 74999,
+      "yieldLow": 30,
+      "yieldHigh": 50,
+      "spotsTotal": 200,
+      "spotsFilled": 89,
+      "isCustomTerms": false
+    },
+    {
+      "name": "Pioneer",
+      "badge": "Popular",
+      "minimumAmount": 75000,
+      "maximumAmount": 299999,
+      "yieldLow": 55,
+      "yieldHigh": 80,
+      "spotsTotal": 40,
+      "spotsFilled": 12,
+      "isCustomTerms": false
+    },
+    {
+      "name": "Visionary",
+      "badge": "Exclusive",
+      "minimumAmount": 300000,
+      "maximumAmount": null,
+      "yieldLow": 80,
+      "yieldHigh": null,
+      "spotsTotal": 10,
+      "spotsFilled": 2,
+      "isCustomTerms": true
+    }
+  ],
+  "milestones": [
+    {
+      "title": "PRIME study first patient implanted",
+      "targetDate": {
+        "$date": "2025-08-15T09:29:21.139Z"
+      },
+      "completed": true,
+      "completedAt": {
+        "$date": "2025-08-15T09:29:21.139Z"
+      }
+    },
+    {
+      "title": "12-month PRIME interim data published",
+      "targetDate": {
+        "$date": "2026-06-15T09:29:21.139Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "N2 device design freeze",
+      "targetDate": {
+        "$date": "2026-09-15T09:29:21.139Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "50-patient expansion fully enrolled",
+      "targetDate": {
+        "$date": "2027-01-15T09:29:21.139Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "FDA PMA submission",
+      "targetDate": {
+        "$date": "2028-04-15T09:29:21.139Z"
+      },
+      "completed": false
+    }
+  ],
+  "documents": [],
+  "riskLevel": "very_high",
+  "createdAt": {
+    "$date": "2026-04-15T09:29:24.650Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-15T10:18:11.279Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69df5a74d307f8be7ce8d5b3"
+  },
+  "name": "Las Vegas Loop — Convention Centre Phase 3",
+  "company": "BoringCompany",
+  "slug": "boring-company-lvcc-phase-3",
+  "tagline": "Stake your claim in the world's first high-speed urban tunnel network",
+  "heroImage": "https://res.cloudinary.com/do2jdvxzh/image/upload/v1776248185/projects/boring-co-lvcc.webp",
+  "heroBgColor": "#FF6B00",
+  "description": "Phase 3 of The Boring Company's Las Vegas Convention Centre Loop extends the network to 69 stations covering the entire Las Vegas Strip and Harry Reid International Airport. Upon completion the system will carry 57,000 passengers per hour, making it the highest-capacity urban transit corridor in the United States.",
+  "highlights": [
+    "57,000 passengers/hr at full Phase 3 capacity",
+    "Airport connection unlocks 50M annual passenger market",
+    "Recurring fare revenue — fully operational Phase 1 & 2 generating cash",
+    "Zero reliance on property taxes or municipal subsidy",
+    "Proprietary boring technology reduces tunnel cost by 70% vs industry"
+  ],
+  "status": "open",
+  "isActive": true,
+  "isFeatured": false,
+  "totalRaiseTarget": 120000000,
+  "currentRaised": 0,
+  "investorCount": 0,
+  "launchDate": {
+    "$date": "2026-05-15T09:29:21.139Z"
+  },
+  "closeDate": {
+    "$date": "2026-12-15T09:29:21.139Z"
+  },
+  "expectedYieldLow": 15,
+  "expectedYieldHigh": 35,
+  "yieldType": "per_cycle",
+  "yieldCycle": "12 months",
+  "tranches": [
+    {
+      "name": "Explorer",
+      "badge": "Entry",
+      "minimumAmount": 5000,
+      "maximumAmount": 49999,
+      "yieldLow": 15,
+      "yieldHigh": 20,
+      "spotsTotal": 600,
+      "spotsFilled": 0,
+      "isCustomTerms": false
+    },
+    {
+      "name": "Pioneer",
+      "badge": "Popular",
+      "minimumAmount": 50000,
+      "maximumAmount": 199999,
+      "yieldLow": 22,
+      "yieldHigh": 28,
+      "spotsTotal": 120,
+      "spotsFilled": 0,
+      "isCustomTerms": false
+    },
+    {
+      "name": "Visionary",
+      "badge": "Exclusive",
+      "minimumAmount": 200000,
+      "maximumAmount": null,
+      "yieldLow": 30,
+      "yieldHigh": 35,
+      "spotsTotal": 25,
+      "spotsFilled": 0,
+      "isCustomTerms": false
+    }
+  ],
+  "milestones": [
+    {
+      "title": "Phase 1 & 2 operational — revenue baseline established",
+      "targetDate": {
+        "$date": "2025-12-15T09:29:21.139Z"
+      },
+      "completed": true,
+      "completedAt": {
+        "$date": "2025-12-15T09:29:21.139Z"
+      }
+    },
+    {
+      "title": "NDOT environmental impact clearance",
+      "targetDate": {
+        "$date": "2026-04-15T09:29:21.139Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "Phase 3 groundbreaking ceremony",
+      "targetDate": {
+        "$date": "2026-06-15T09:29:21.139Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "Airport tunnel boring complete",
+      "targetDate": {
+        "$date": "2027-04-15T09:29:21.139Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "Full Phase 3 public opening",
+      "targetDate": {
+        "$date": "2028-02-15T09:29:21.139Z"
+      },
+      "completed": false
+    }
+  ],
+  "documents": [],
+  "riskLevel": "medium",
+  "createdAt": {
+    "$date": "2026-04-15T09:29:24.825Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-15T10:16:24.861Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69df624b4c12d0a754ad82fa"
+  },
+  "name": "Dogecoin Reserve Fund",
+  "company": "DOGE",
+  "slug": "doge-reserve-fund",
+  "tagline": "Ride the world's most iconic meme coin with institutional-grade exposure",
+  "heroImage": "https://res.cloudinary.com/do2jdvxzh/image/upload/v1776248208/projects/doge-reserve.jpg",
+  "heroBgColor": "#C2A633",
+  "description": "The Dogecoin Reserve Fund pools investor capital into a professionally managed DOGE position, capturing upside from the growing ecosystem adoption — including payment integrations, social tipping rails, and institutional accumulation. The fund operates a disciplined DCA and rebalancing strategy to reduce volatility drag while maintaining full DOGE exposure.",
+  "highlights": [
+    "Professionally managed DOGE position with DCA strategy",
+    "Growing merchant and payment rail adoption globally",
+    "Backed by sustained retail and institutional accumulation",
+    "Transparent on-chain holdings — auditable in real time",
+    "Low correlation to traditional equity markets"
+  ],
+  "status": "open",
+  "isActive": true,
+  "isFeatured": true,
+  "totalRaiseTarget": 50000000,
+  "currentRaised": 8750000,
+  "investorCount": 412,
+  "launchDate": {
+    "$date": "2026-03-15T10:02:48.456Z"
+  },
+  "closeDate": {
+    "$date": "2026-10-15T10:02:48.456Z"
+  },
+  "expectedYieldLow": 40,
+  "expectedYieldHigh": 120,
+  "yieldType": "on_exit",
+  "riskLevel": "high",
+  "tranches": [
+    {
+      "name": "Explorer",
+      "badge": "Entry",
+      "minimumAmount": 1000,
+      "maximumAmount": 9999,
+      "yieldLow": 40,
+      "yieldHigh": 60,
+      "spotsTotal": 600,
+      "spotsFilled": 287,
+      "isCustomTerms": false
+    },
+    {
+      "name": "Pioneer",
+      "badge": "Popular",
+      "minimumAmount": 10000,
+      "maximumAmount": 49999,
+      "yieldLow": 65,
+      "yieldHigh": 90,
+      "spotsTotal": 120,
+      "spotsFilled": 53,
+      "isCustomTerms": false
+    },
+    {
+      "name": "Visionary",
+      "badge": "Exclusive",
+      "minimumAmount": 50000,
+      "maximumAmount": null,
+      "yieldLow": 95,
+      "yieldHigh": 120,
+      "spotsTotal": 25,
+      "spotsFilled": 6,
+      "isCustomTerms": false
+    }
+  ],
+  "milestones": [
+    {
+      "title": "Fund structure & custody established",
+      "description": "Multi-sig cold wallet custody with independent auditor",
+      "targetDate": {
+        "$date": "2026-02-15T10:02:48.456Z"
+      },
+      "completed": true,
+      "completedAt": {
+        "$date": "2026-02-15T10:02:48.456Z"
+      }
+    },
+    {
+      "title": "Initial DOGE accumulation phase complete",
+      "targetDate": {
+        "$date": "2026-04-15T10:02:48.456Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "Payment rail partnership announcement",
+      "targetDate": {
+        "$date": "2026-06-15T10:02:48.456Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "First quarterly performance report issued",
+      "targetDate": {
+        "$date": "2026-07-15T10:02:48.456Z"
+      },
+      "completed": false
+    },
+    {
+      "title": "Exit window opens for investors",
+      "targetDate": {
+        "$date": "2026-10-15T10:02:48.456Z"
+      },
+      "completed": false
+    }
+  ],
+  "documents": [],
+  "createdAt": {
+    "$date": "2026-04-15T10:02:48.458Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-15T10:16:47.829Z"
+  }
+}]
